@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Abrir Telegram</title>
+  <script>
+    function openTelegram() {
+      window.location = "tg://resolve?domain=+CT670Iu-ZOE0MGFh";
+      setTimeout(function() {
+        window.location = "  https://t.me/+st5S39kA50FkMzkx     ";
+      }, 500);
+    }
+  </script>
+</head>
+<body onload="openTelegram()">
+  <p>Abrindo Telegram...</p>
+</body>
+</html>
